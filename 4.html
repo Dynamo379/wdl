@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Combined Code Viewer</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+        .file-name {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .code-box {
+            background: #222;
+            color: #0f0;
+            padding: 15px;
+            border-radius: 8px;
+            position: relative;
+            margin-bottom: 30px;
+        }
+        button {
+            position: absolute;
+            right: 10px;
+            top: 10px;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+        pre {
+            white-space: pre-wrap;
+            margin: 0;
+        }
+        h2 {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>My Code Collection</h1>
+
+<!-- ===== HTML FILE ===== -->
+<h2>index.html</h2>
+
+<div class="code-box">
+    <button onclick="copyCode('code1')">Copy</button>
+    <pre id="code1">
+
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;CSS Example&lt;/title&gt;
+
+    &lt;link rel="stylesheet" href="style.css"&gt;
+
+    &lt;style&gt;
+        h1 {
+            color: blue;
+            text-align: center;
+        }
+        table {
+            border: 2px solid black;
+            border-collapse: collapse;
+        }
+        th {
+            background-color: lightgray;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;center&gt;
+    &lt;h2 style="color: red; text-align: center;"&gt;Student Table&lt;/h2&gt;
+
+    &lt;h1&gt;My Web Page&lt;/h1&gt;
+
+    &lt;table border="1"&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Name&lt;/th&gt;
+            &lt;th&gt;City&lt;/th&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Vishvajeet&lt;/td&gt;
+            &lt;td&gt;Pune&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Rahul&lt;/td&gt;
+            &lt;td&gt;Mumbai&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/table&gt;
+    &lt;/center&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+
+    </pre>
+</div>
+
+<!-- ===== CSS FILE ===== -->
+<h2>style.css</h2>
+
+<div class="code-box">
+    <button onclick="copyCode('code2')">Copy</button>
+    <pre id="code2">
+
+body {
+    background-color: lightyellow;
+}
+
+td {
+    color: green;
+    text-align: center;
+}
+
+    </pre>
+</div>
+
+<script>
+function copyCode(id) {
+    let code = document.getElementById(id).innerText;
+    navigator.clipboard.writeText(code);
+    alert("Code Copied!");
+}
+</script>
+
+</body>
+</html>

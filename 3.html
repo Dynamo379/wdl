@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Copy Form Code</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+        .code-box {
+            background: #222;
+            color: #0f0;
+            padding: 15px;
+            border-radius: 8px;
+            position: relative;
+        }
+        button {
+            position: absolute;
+            right: 10px;
+            top: 10px;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+        pre {
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Registration Form Code</h2>
+
+<div class="code-box">
+    <button onclick="copyCode()">Copy</button>
+    <pre id="code">
+
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Simple Form&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+    &lt;center&gt;&lt;h2&gt;Registration Form&lt;/h2&gt;&lt;/center&gt;
+
+    &lt;form&gt;
+        &lt;center&gt;  
+        Name: &lt;input type="text" name="name"&gt;&lt;br&gt;&lt;br&gt;
+
+        Email: &lt;input type="email" name="email"&gt;&lt;br&gt;&lt;br&gt;
+
+        Gender:
+        &lt;input type="radio" name="gender"&gt; Male
+        &lt;input type="radio" name="gender"&gt; Female&lt;br&gt;&lt;br&gt;
+
+        Date of Birth:
+        &lt;input type="date" name="dob"&gt;&lt;br&gt;&lt;br&gt;
+
+        &lt;input type="submit" value="Submit"&gt;
+        &lt;/center&gt;
+        
+    &lt;/form&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+
+    </pre>
+</div>
+
+<script>
+function copyCode() {
+    let code = document.getElementById("code").innerText;
+    navigator.clipboard.writeText(code);
+    alert("Code Copied!");
+}
+</script>
+
+</body>
+</html>

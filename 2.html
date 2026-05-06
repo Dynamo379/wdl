@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Copy Code Page</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+        .code-box {
+            background: #222;
+            color: #0f0;
+            padding: 15px;
+            border-radius: 8px;
+            position: relative;
+        }
+        button {
+            position: absolute;
+            right: 10px;
+            top: 10px;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+        pre {
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Simple Web Page Code</h2>
+
+<div class="code-box">
+    <button onclick="copyCode()">Copy</button>
+    <pre id="code">
+
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Simple Web Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+    &lt;h2&gt;My Web Page&lt;/h2&gt;
+
+    &lt;!-- Image --&gt;
+    &lt;img src="jpeg" alt="Image" height="20%" width="50%"&gt;
+
+    &lt;br&gt;&lt;br&gt;
+
+    &lt;!-- Hyperlink --&gt;
+    &lt;a href="https://www.google.com"&gt;Visit Google&lt;/a&gt;
+
+    &lt;br&gt;&lt;br&gt;
+
+    &lt;!-- Nested Table --&gt;
+    &lt;table border="1"&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Main Table&lt;/td&gt;
+            &lt;td&gt;
+                &lt;table border="1"&gt;
+                    &lt;tr&gt;
+                        &lt;td&gt;A&lt;/td&gt;
+                        &lt;td&gt;B&lt;/td&gt;
+                    &lt;/tr&gt;
+                &lt;/table&gt;
+            &lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/table&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+
+    </pre>
+</div>
+
+<script>
+function copyCode() {
+    let code = document.getElementById("code").innerText;
+    navigator.clipboard.writeText(code);
+    alert("Code Copied!");
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Copy Code Example</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+        .code-box {
+            background: #222;
+            color: #0f0;
+            padding: 15px;
+            border-radius: 8px;
+            position: relative;
+        }
+        button {
+            position: absolute;
+            right: 10px;
+            top: 10px;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+        pre {
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>My Personal Details Code</h2>
+
+<div class="code-box">
+    <button onclick="copyCode()">Copy</button>
+    <pre id="code">
+
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;My Personal Details&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+    &lt;center&gt;
+        &lt;h1&gt;&lt;u&gt;Personal Details&lt;/u&gt;&lt;/h1&gt;
+
+        &lt;p&gt;&lt;b&gt;Name:&lt;/b&gt; Vishvajeet Babar&lt;/p&gt;
+        &lt;p&gt;&lt;i&gt;Course:&lt;/i&gt; Computer Engineering&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;College:&lt;/b&gt; XYZ Polytechnic&lt;/p&gt;
+        &lt;p&gt;&lt;u&gt;City:&lt;/u&gt; Pune&lt;/p&gt;
+
+        &lt;p&gt;&lt;b&gt;About Me:&lt;/b&gt;&lt;/p&gt;
+        &lt;p&gt;
+            I am a &lt;b&gt;student&lt;/b&gt; who loves &lt;i&gt;coding&lt;/i&gt; and learning new technologies.
+            I enjoy working on &lt;u&gt;projects&lt;/u&gt; and improving my skills.
+        &lt;/p&gt;
+    &lt;/center&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+
+    </pre>
+</div>
+
+<script>
+function copyCode() {
+    let code = document.getElementById("code").innerText;
+    navigator.clipboard.writeText(code);
+    alert("Code Copied!");
+}
+</script>
+
+</body>
+</html>
